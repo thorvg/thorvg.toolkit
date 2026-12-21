@@ -104,10 +104,7 @@ bool Window::ready()
     if (!ready) return false;
 
     // initiate the first rendering before window pop-up.
-    if (!CHECK(canvas->draw())) return false;
-    if (!CHECK(canvas->sync())) return false;
-
-    return true;
+    return draw();
 }
 
 void Window::show()
